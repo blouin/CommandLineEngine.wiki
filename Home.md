@@ -1,7 +1,7 @@
 This wiki hosts the guide to using CommandLineEngine.
 
 ## Basics
-* [[Using the engine|Using-the-engine]
+* [[Using the engine|Using-the-engine]]
 * [[Configuring commands|Configuring-commands]]
    * [[Defining a default command|Defining-a-default-command]]
 * [[Configuring parameters|Configuring-parameters]]
