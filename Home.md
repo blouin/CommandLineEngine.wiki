@@ -2,15 +2,14 @@
 This wiki hosts the guide to using CommandLineEngine.
 
 ## Basics
-* [[Configuring commands|Configuring-commands]]
-   * [[Defining a default command|Default-commands]]
-* Configuring parameters
-   * Hiding parameters from help
 * Using the engine
+* [[Configuring commands|Configuring-commands]]
+   * [[Defining a default command|Defining-a-default-command]]
+* [[Configuring parameters|Configuring-parameters]]
 * Understanding exceptions
 
 ## Customization
-* Applying custom rules when loading commands
+* Applying custom rules when parsing commands
 * Applying custom rules when evaluation arguments
 * Creating custom help output
 
