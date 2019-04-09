@@ -4,11 +4,13 @@ A command represents an executable unit of work that can be executed by your too
 ## The `Command` attribute
 Any method which is meant to be executable, i.e. a command, should be decorated with the `Command` attribute, located in the `CommandLineEngine.Attributes` namespace. 
 This attribute accepts the following values, all of which are optional:
+
 Property | Use
----------|----
+------------ | -------------
 Name | Allows you to override the name of the command, by default, uses the method name. 
 Description | Allows you to specify a description for the method, will be shown in help.
 HelpUrl | Allows you to specify a URL for more information, will be shown in help.
+
 > A command will be executable using `MyApp.exe commandName`
 
 ## Static methods
