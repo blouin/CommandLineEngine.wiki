@@ -1,4 +1,3 @@
-# Configuring command parameters
 A command is usually executed with parameters, which map to the parameters of the functions.
 Since parameters can have default values, command parameters are printed in help as **parameters** when required and **options** when optional (or having default values). represents an executable unit of work that can be executed by your tool.  
 
@@ -15,7 +14,9 @@ Description | Allows you to specify a description for the parameter, will be sho
 
 > A command will be executable using `MyApp.exe commandName --name nameValue -shortName shortNameValue`
 
-## The `ParameterHidden` attribute
+<br />
+
+### The `ParameterHidden` attribute
 Parameters can be hidden from help generated on execution. The parameter you wish to hide from help simply needs to be decorated with the `ParameterHidden` attribute, located in the `CommandLineEngine.Attributes` namespace. 
 This attribute has not additional properties
 > This can be useful for debug purposes. Hidden parameters will still be read and passed to the command during execution.

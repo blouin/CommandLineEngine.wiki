@@ -1,4 +1,3 @@
-# Defining a default command
 One command can optionally be set as the default command, so that it does not need to be specified by the user at run-time. 
 > Defining a default command is not required in case you define a single command in your code. The engine will automatically known to execute.
 
