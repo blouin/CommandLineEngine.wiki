@@ -13,7 +13,7 @@ When loading the code, the library performs the following check, and will raise 
 1. Ensure there is at least one command.
 1. Ensure there is at most one default command.
 1. Ensure no command name have spaces in them.
-1. Ensure no command are reserved keywords (by default: ``--help`, `-h`, `?`).
+1. Ensure no command are reserved keywords (by default: `--help`, `-h`, `?`).
 1. Ensure all commands have distinct names.
 1. Ensure all custom validation rules are valid. See [[Applying custom rules when parsing commands|Applying-custom-rules-when-parsing-commands]]
 1. Evaluate command parameters.
@@ -27,7 +27,7 @@ When loading the code, the library performs the following check, and will raise 
 This exception is thrown when validating input arguments (from user) and executing commands.
 Most cases of invalid arguments will simply print the help on how to use your API, but some cases can throw errors.
 
-1. Invalid type is recived (argument is converted from `string` on command line to the type specified in the method).
+1. Invalid type is recived (command line argument is converted from `string` to the type specified in the method using `Convert.ChangeType()`).
 1. Can not find a public non-empty constructor (in case command is not static).
 1. Any exceptions raised in your logic.
 
