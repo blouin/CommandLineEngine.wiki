@@ -2,7 +2,7 @@ When the code is executed by the user, the first argument is the command name, f
 The library will find the command and execute it passing in the parameters recieved. 
 Otherwise, it will print help information.
 
-<br /><br />
+<br />
 
 Assuming the code compiles to MyApp.exe, a sample command would be
 ```
