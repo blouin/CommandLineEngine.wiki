@@ -6,9 +6,10 @@ Both exceptions will provide detail about the error by checking the `OperationMe
 ## Parsing error: `CommandLineEngineDevelopperException`
 This exception is thrown when the configuration of available commands is invalid. 
 These errors do not depend on the arguments recieved, simply based on discovery of available commands and parameters.
-They require code changes by the developper before being valid.
+They require code changes by the developper to fix.
 
 When loading the code, the library performs the following check, and will raise an error in invalid check:
+1. Scan all methods in the types specified.
 1. Ensure there is at least one command.
 1. Ensure there is at most one default command.
 1. Ensure no command name have spaces in them.
