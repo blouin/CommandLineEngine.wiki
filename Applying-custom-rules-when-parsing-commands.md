@@ -1,4 +1,4 @@
-You may include custom rules / logic when parsing arguments. 
+You may include custom rules / logic when parsing command line arguments. 
 For instance, you may have a parameter only required in case another has a specific value.
 For this, you need to write the rule in code.
 
@@ -6,7 +6,7 @@ For this, you need to write the rule in code.
 
 ### The `ParameterRule` attribute
 Derive a class from `ParameterRuleAttribute`, located in the `CommandLineEngine.Attributes` namespace, in order to create a rule in your language of choice. 
-Then decorate the method parameter you wish to apply the rule.
+Then decorate the method parameter you wish to apply the rule. The rule will be evaluated when your command is executed.
 
 <br />
 
