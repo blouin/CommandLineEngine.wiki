@@ -5,7 +5,7 @@ In order to execute a command, you need to call the engine from your code.
 
 ## The `CommandExecutor`
 This class contains a single method, `Execute()`, whose main propose is to execute.
-> This method *should* be called from the `Main` method, by passing the recieved arguments.
+> This method *should* be called from the `Main` method, by passing the recieved command line arguments.
 
 Many overloads exists, but the full list of parameters is:
 
