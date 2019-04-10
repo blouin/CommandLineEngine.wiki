@@ -11,7 +11,7 @@ Both properties are of type `string`.
 <br />
 
 ## Using `Parser.Configuration` for reserved keywords
-The reserved keywords can be changed by using the `LongParameterPrefix` and `ShortParameterPrefix` properties on `Action<Parser.Configuration> configurationBuilder`.
+The reserved keywords can be changed by using the `HelpCommandNames` property on `Action<Parser.Configuration> configurationBuilder`.
 This property is a `string[]`.
 
 > These keywords, when specified by a user calling your program, will print help.
