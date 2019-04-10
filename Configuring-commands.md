@@ -1,6 +1,5 @@
 A command represents an executable unit of work that can be executed by your tool.  Defining at least one method with the `[Command]` attribute is the only required modification you need to do in your code in order for it to be executable on the command line.
 
-<br />
 
 ## The `Command` attribute
 Any method which is meant to be executable, i.e. a command, should be decorated with the `Command` attribute, located in the `CommandLineEngine.Attributes` namespace. 

@@ -11,7 +11,7 @@ This wiki hosts the guide to using CommandLineEngine.
    * [[Applying custom rules when parsing commands|Applying-custom-rules-when-parsing-commands]]
 * [[Calling the engine in your code|Calling-the-engine-in-your-code]]
    * [[Changing the application name|Changing-the-application-name]]
-   * [[Changing argument prefix|Changing-argument-prefix]]
+   * [[Changing argument prefix and reserved keywords|Changing-argument-prefix-and-reserved-keywords]]
 * [[Understanding exceptions|Understanding-exceptions]]
 
 ## Customization

@@ -4,7 +4,6 @@ Help generated when:
 * Not all arguments are specified, help will print command information.
 * Requested by the caller, using any of the reserved keywords.
 
-<br />
 
 ## Included formatters 
 Included in the library are two formatters. They are both located in the `CommandLineEngine.Formatter` namespace. 
