@@ -8,7 +8,7 @@ This wiki hosts the guide to using CommandLineEngine.
    * [[Defining a default command|Defining-a-default-command]]
 * [[Configuring parameters|Configuring-parameters]]
    * [[Hiding parameters from help|Hiding-parameters-from-help]]
-   * [[Applying custom rules when parsing commands|Applying-custom-rules-when-parsing-commands]]
+   * [[Applying custom rules when executing commands|Applying-custom-rules-when-parsing-commands]]
 * [[Calling the engine in your code|Calling-the-engine-in-your-code]]
    * [[Changing the application name|Changing-the-application-name]]
    * [[Changing argument prefix and reserved keywords|Changing-argument-prefix-and-reserved-keywords]]
@@ -16,7 +16,7 @@ This wiki hosts the guide to using CommandLineEngine.
 
 ## Customization
 * [[Creating custom help output|Creating-custom-help-output]]
-* Applying custom rules when evaluation arguments (page coming soon)
+* Applying custom rules when parsing (page coming soon)
 
 ## Advanced
 * Obtain full arguments in command (page coming soon)
