@@ -3,6 +3,7 @@ Help generated when:
 * No command is found, help will print all available commands.
 * Not all arguments are specified, help will print command information.
 * Requested by the caller, using any of the reserved keywords.
+* When you call `CommandParser.PrintHelp()`
 
 <br />
 
