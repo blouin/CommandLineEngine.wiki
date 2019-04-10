@@ -25,7 +25,7 @@ When loading the code, the library performs the following check, and will raise 
 
 ## Execution error: `CommandLineEngineException`
 This exception is thrown when validating input arguments (from user) and executing commands.
-Most cases of invalid arguments will simply print the help on how to use your API, but some cases can throw errors.
+Most cases of invalid arguments will simply print the help on how to use your application, but some cases can throw errors.
 
 1. Invalid type is recived (command line argument is converted from `string` to the type specified in the method using `Convert.ChangeType()`).
 1. Can not find a public non-empty constructor (in case command is not static).
