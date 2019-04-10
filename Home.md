@@ -16,7 +16,7 @@ This wiki hosts the guide to using CommandLineEngine.
 
 ## Customization
 * [[Creating custom help output|Creating-custom-help-output]]
-* Applying custom rules when parsing (page coming soon)
+* Applying custom rules when parsing commands (page coming soon)
 
 ## Advanced
 * Obtain full arguments in command (page coming soon)
