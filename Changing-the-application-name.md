@@ -1,5 +1,7 @@
 You can customize you application by providing information (such as a name) that will be printed in help.
 
+<br />
+
 ## Using `Parser.Configuration.Program`
 The name can be changed by using the `Program` property on `Action<Parser.Configuration> configurationBuilder`.
 

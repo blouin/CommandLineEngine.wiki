@@ -1,6 +1,7 @@
 Exceptions thrown by the library fall into one of the two following categories: **parse exceptions** and **execution exception**.
 Both exceptions will provide detail about the error by checking the `OperationMessages` so you debug the error.
 
+<br />
 
 ## Parsing error: `CommandLineEngineDevelopperException`
 This exception is thrown when the configuration of available commands is invalid. 
@@ -20,6 +21,7 @@ When loading the code, the library performs the following check, and will raise 
    1. Ensure no parameters are reserved keywords (by default: `--help`, `-h`, `?`).
 
 <br />
+
 ## Execution error: `CommandLineEngineException`
 This exception is thrown when validating input arguments (from user) and executing commands.
 Most cases of invalid arguments will simply print the help on how to use your API, but some cases can throw errors.

@@ -1,5 +1,7 @@
 You can customize you application by changing the argument prefixes and reserved keywords.
 
+<br />
+
 ## Using `Parser.Configuration` for prefixes
 The prefixes can be changed by using the `LongParameterPrefix` and `ShortParameterPrefix` properties on `Action<Parser.Configuration> configurationBuilder`.
 Both properties are of type `string`.

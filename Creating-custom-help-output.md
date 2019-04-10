@@ -4,10 +4,11 @@ Help generated when:
 * Not all arguments are specified, help will print command information.
 * Requested by the caller, using any of the reserved keywords.
 
+<br />
 
 ## Included formatters 
 Included in the library are two formatters. They are both located in the `CommandLineEngine.Formatter` namespace. 
-Formatter | Use
+Type | Use
 ------------ | -------------
 Console | Outputs help to a console. 
 Text | Outputs help to a StringBuilder (passed in constructor).
@@ -21,7 +22,7 @@ The library uses `IHelpFormatter`, located in the root `CommandLineEngine` names
 You can create a class implementing the interface, and simply supply it.
 
 The interface has a single method to implement with the following parameters:
-Parameter | Use
+Property | Use
 ------------ | -------------
 configuration | Configuration returned from parsing all commands and parameters. 
 command | Single command to output. Note that the command can be `null`, and you are expected to print help for all commands in this case.

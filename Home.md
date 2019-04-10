@@ -1,7 +1,7 @@
 This wiki hosts the guide to using CommandLineEngine.
 
 ## Your program
-* [[Calling your program|Calling-your-program]]
+* [[How should users call your program|How-should-users-call-your-program]]
 
 ## Basics
 * [[Configuring commands|Configuring-commands]]
@@ -21,5 +21,3 @@ This wiki hosts the guide to using CommandLineEngine.
 ## Advanced
 * Obtain full arguments in command (page coming soon)
 * Modifying the argument parser algorithm (page coming soon)
-
-> Need more information or have an idea? Do not hesitate to reach out or open a pull request.
