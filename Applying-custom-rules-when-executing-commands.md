@@ -1,4 +1,4 @@
-You may include custom rules / logic when parsing command line arguments. 
+You may include custom rules / logic when executing commamds. 
 For instance, you may have a parameter only required in case another has a specific value.
 For this, you need to write the rule in code.
 
