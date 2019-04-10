@@ -1,11 +1,11 @@
 A command is usually executed with parameters, which map to the parameters of the functions.
-Since parameters can have default values, command parameters are printed in help as **parameters** when required and **options** when optional (or having default values). 
+Since code parameters can have default values, command parameters are printed in help as **parameters** when required and **options** when optional (or having default values). 
 
 <br />
 
 ## The `Parameter` attribute
 All method parameters are automatically mapped to either parameters or options depending on if a default value is specified in the code.
-Hoever, it is possible to decorate a function parameter the `Parameter` attribute, located in the `CommandLineEngine.Attributes` namespace. 
+Hoever, it is possible to decorate a parameter the `Parameter` attribute, located in the `CommandLineEngine.Attributes` namespace. 
 This attribute accepts the following values, all of which are optional:
 
 Property | Use
