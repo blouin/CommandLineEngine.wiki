@@ -1,5 +1,5 @@
 A command is usually executed with parameters, which map to the parameters of the functions.
-Since parameters can have default values, command parameters are printed in help as **parameters** when required and **options** when optional (or having default values). represents an executable unit of work that can be executed by your tool.  
+Since parameters can have default values, command parameters are printed in help as **parameters** when required and **options** when optional (or having default values). 
 
 <br />
 
