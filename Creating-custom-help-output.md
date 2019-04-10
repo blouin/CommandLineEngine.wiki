@@ -8,6 +8,7 @@ Help generated when:
 
 ## Included formatters 
 Included in the library are two formatters. They are both located in the `CommandLineEngine.Formatter` namespace. 
+
 Type | Use
 ------------ | -------------
 Console | Outputs help to a console. 
@@ -22,6 +23,7 @@ The library uses `IHelpFormatter`, located in the root `CommandLineEngine` names
 You can create a class implementing the interface, and simply supply it.
 
 The interface has a single method to implement with the following parameters:
+
 Property | Use
 ------------ | -------------
 configuration | Configuration returned from parsing all commands and parameters. 
