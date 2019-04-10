@@ -6,4 +6,4 @@ Parameters can be hidden from help generated on execution. This can be useful fo
 The parameter you wish to hide from help simply needs to be decorated with the `ParameterHidden` attribute, located in the `CommandLineEngine.Attributes` namespace. 
 This attribute has not additional properties.
 
-> Hidden parameters will still be read and passed to the command during execution.
+> Hidden parameters will still be parsed and passed to the command during execution.
