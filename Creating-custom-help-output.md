@@ -21,7 +21,7 @@ Text | Outputs help to a StringBuilder (passed in constructor).
 
 ## Creating your help
 The library uses `IHelpFormatter`, located in the root `CommandLineEngine` namespace when it needs to display help.
-You can create a class implementing the interface, and simply supply it.
+You can create a class implementing the interface, and simply supply it to the engine.
 
 The interface has a single method to implement with the following parameters:
 
