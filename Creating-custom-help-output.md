@@ -5,6 +5,7 @@ Help generated when:
 * Requested by the caller, using any of the reserved keywords.
 
 <br />
+
 ## Included formatters 
 Included in the library are two formatters. They are both located in the `CommandLineEngine.Formatter` namespace. 
 Formatter | Use
@@ -15,6 +16,7 @@ Text | Outputs help to a StringBuilder (passed in constructor).
 > By default, the `Console` formatter is used if none is specified.
 
 <br />
+
 ## Creating your help
 The library uses `IHelpFormatter`, located in the root `CommandLineEngine` namespace when it needs to display help.
 You can create a class implementing the interface, and simply supply it.

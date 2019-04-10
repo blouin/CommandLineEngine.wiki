@@ -2,6 +2,7 @@ Exceptions thrown by the library fall into one of the two following categories: 
 Both exceptions will provide detail about the error by checking the `OperationMessages` so you debug the error.
 
 <br />
+
 ## Parsing error: `CommandLineEngineDevelopperException`
 This exception is thrown when the configuration of available commands is invalid. 
 These errors do not depend on the arguments recieved, simply based on discovery of available commands and parameters.

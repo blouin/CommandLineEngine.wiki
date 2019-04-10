@@ -3,9 +3,12 @@ For instance, you may have a parameter only required in case another has a speci
 For this, you need to write the rule in code.
 
 <br />
+
 ### The `ParameterRule` attribute
 Derive a class from `ParameterRuleAttribute`, located in the `CommandLineEngine.Attributes` namespace, in order to create a rule in your language of choice. 
 Then decorate the method parameter you wish to apply the rule.
+
+<br />
 
 Example:
 ```c#
