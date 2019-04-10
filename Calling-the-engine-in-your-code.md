@@ -1,5 +1,5 @@
 You can use the two classes in the root `CommandLineEngine` namespace to interact with your code once configured.
-In order to execute engines, you need to call the engine from your code.
+In order to execute a command, you need to call the engine from your code.
 
 <br />
 
