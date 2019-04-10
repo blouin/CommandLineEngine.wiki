@@ -26,5 +26,6 @@ Most cases of invalid arguments will simply print the help on how to use your AP
 
 1. Invalid type is recived (argument is converted from `string` on command line to the type specified in the method).
 1. Can not find a public non-empty constructor (in case command is not static).
+1. Any exceptions raised in your logic.
 
-> In order to avoid some of these issues, I recommand leaving method parameters as string and performing the cast yourself.
+> I recommand leaving method parameters as string and performing the cast yourself.

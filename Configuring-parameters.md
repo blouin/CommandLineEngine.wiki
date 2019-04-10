@@ -14,9 +14,3 @@ ShortName | Allows you to specify a a short name for the parameter. Passed as `-
 Description | Allows you to specify a description for the parameter, will be shown in help.
 
 > A command will be executable using `MyApp.exe commandName --name nameValue -shortName shortNameValue`
-
-<br />
-### The `ParameterHidden` attribute
-Parameters can be hidden from help generated on execution. The parameter you wish to hide from help simply needs to be decorated with the `ParameterHidden` attribute, located in the `CommandLineEngine.Attributes` namespace. 
-This attribute has not additional properties
-> This can be useful for debug purposes. Hidden parameters will still be read and passed to the command during execution.
