@@ -1,5 +1,5 @@
 Exceptions thrown by the library fall into one of the two following categories: **parse exceptions** and **execution exception**.
-Both exceptions will provide detail about the error by checking the `OperationMessages` so you debug the error.
+Both exceptions will provide detail about the error by checking the `OperationMessages` property.
 
 <br />
 
