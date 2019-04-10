@@ -16,7 +16,7 @@ Type[] types | Type in which to extract commands. Can be `null` to scan entire a
 IHelpFormatter helpFormatter | Formatter to use when displaying help. By default, to a console.
 Action<Parser.Configuration> configurationBuilder | Action to configure the engine.
 
-> If you pass `null` as arguments, they will be gathered from the `Environment` class.
+> If you pass `null` as `args`, they will be gathered from the `Environment` class.
 
 <br />
 
