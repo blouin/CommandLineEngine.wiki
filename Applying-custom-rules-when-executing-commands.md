@@ -1,4 +1,4 @@
-You may include custom rules / logic when executing commamds. 
+You may include custom rules / logic when executing commands. 
 For instance, you may have a parameter only required in case another has a specific value.
 For this, you need to write the rule in code.
 
