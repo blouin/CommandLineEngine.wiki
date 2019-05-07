@@ -1,4 +1,4 @@
-A command is usually executed with parameters, which map to the parameters of the functions.
+A command is executed with parameters, which map to the parameters of the functions.
 Since code parameters can have default values, command parameters are printed in help as **parameters** when required and **options** when optional (or having default values). 
 
 <br />
