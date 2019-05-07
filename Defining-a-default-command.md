@@ -5,6 +5,6 @@ One command can optionally be set as the default command, so that it does not ne
 
 ## The `CommandDefault` attribute
 The command you wish to define as the default simply needs to be decorated with the `CommandDefault` attribute, located in the `CommandLineEngine.Attributes` namespace. 
-This attribute has not additional properties.
+This attribute has no additional properties.
 
 > A single command can be defined as the default.
