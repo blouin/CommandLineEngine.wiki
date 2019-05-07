@@ -4,8 +4,8 @@ Since code parameters can have default values, command parameters are printed in
 <br />
 
 ## The `Parameter` attribute
-All method parameters are automatically mapped to either parameters or options depending on if a default value is specified in the code.
-Hoever, it is possible to decorate a parameter the `Parameter` attribute, located in the `CommandLineEngine.Attributes` namespace. 
+All method parameters are automatically mapped to either parameters or options depending on if a default value is specified in the code and the method name is used.
+However, it is possible to decorate a parameter the `Parameter` attribute, located in the `CommandLineEngine.Attributes` namespace to override values. 
 This attribute accepts the following values, all of which are optional:
 
 Property | Use
