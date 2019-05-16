@@ -19,5 +19,5 @@ This wiki hosts the guide to using CommandLineEngine.
 * Applying custom rules when parsing commands (page coming soon)
 
 ## Advanced
-* Obtain full arguments in command (page coming soon)
+* System parameters passed in commands (page coming soon)
 * Modifying the argument parser algorithm (page coming soon)
